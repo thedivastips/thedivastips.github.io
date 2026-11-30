@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divas Tips · Inés</title>
+<meta name="description" content="Lo que tu piel, tu pelo y tus uñas no te cuentan. Belleza explicada por dentro, sin rollos.">
+<meta property="og:title" content="Divas Tips · Inés">
+<meta property="og:description" content="Belleza explicada por dentro, sin rollos.">
+<meta property="og:image" content="https://elbecarriioo.github.io/divastips/ines.jpg">
+<meta property="og:url" content="https://elbecarriioo.github.io/divastips/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FBF4EE">
+<link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: "Texto"; src: url(Figtree-Medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Texto"; src: url(Figtree-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+:root {
+  --fondo: #FBF4EE; --tarjeta: #FFFFFF; --linea: #EEDFD6; --rubor: #F6DCE3; --rosa: #D9527F; --rosa-hondo: #B23A66;
+  --oro: #C9A15A; --oro-claro: #E8D3A6; --tinta: #3B1E2B; --tinta-2: #7D5B67; --tinta-3: #A88B94;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh; background: var(--fondo); color: var(--tinta);
+  font-family: "Texto", system-ui, sans-serif; font-weight: 500; -webkit-font-smoothing: antialiased;
+  display: flex; justify-content: center; padding: 44px 16px 36px; position: relative; overflow-x: hidden;
+}
+/* los dos halos de color van en una capa propia recortada: así nunca ensanchan la página en el móvil */
+.halo { position: absolute; top: 0; left: 0; right: 0; height: 760px; overflow: hidden; z-index: 0; pointer-events: none; }
+.halo::before, .halo::after { content: ""; position: absolute; border-radius: 50%; filter: blur(60px); }
+.halo::before { width: 420px; height: 420px; background: #F8D3DE; top: -160px; left: 50%; transform: translateX(-70%); opacity: 0.75; }
+.halo::after { width: 320px; height: 320px; background: #F3E2C4; top: 260px; left: 50%; transform: translateX(10%); opacity: 0.55; }
+main { position: relative; z-index: 1; width: 100%; max-width: 440px; display: flex; flex-direction: column; align-items: center; }
+
+.espejo { position: relative; width: 168px; height: 212px; padding: 6px; border-radius: 84px 84px 22px 22px; background: linear-gradient(160deg, #F3E3BF, var(--oro) 45%, #EBD5A4 70%, #B98D45); box-shadow: 0 18px 40px rgba(120, 60, 70, 0.16); }
+.espejo .parpadeo { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); opacity: 0; }
+.espejo.cierra .parpadeo { opacity: 1; }
+.espejo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; border-radius: 78px 78px 17px 17px; display: block; border: 3px solid #FFF8EE; background: #F4A9C3; }
+.sello { position: absolute; bottom: -12px; left: 50%; transform: translateX(-50%); background: var(--tinta); color: #FFF4EC; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; white-space: nowrap; font-weight: 700; }
+
+h1 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-style: italic; font-size: 44px; line-height: 1; letter-spacing: -0.01em; margin-top: 30px; }
+.usuario { margin-top: 8px; font-size: 13px; letter-spacing: 0.04em; color: var(--tinta-2); }
+.bio { margin-top: 14px; text-align: center; font-size: 15.5px; line-height: 1.55; color: var(--tinta); max-width: 330px; }
+.bio em { font-family: "Fraunces", Georgia, serif; font-style: italic; font-weight: 400; color: var(--rosa-hondo); font-size: 1.08em; }
+
+.redes { display: flex; gap: 10px; margin-top: 18px; }
+.red { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: var(--tarjeta); border: 1px solid var(--linea); color: var(--tinta); transition: transform .2s, border-color .2s; }
+.red:hover { transform: translateY(-2px); border-color: var(--oro-claro); }
+.red svg { width: 19px; height: 19px; }
+
+.seccion { width: 100%; margin-top: 34px; }
+.titulo { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.titulo h2 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 20px; white-space: nowrap; }
+.titulo h2 i { font-weight: 400; color: var(--rosa-hondo); }
+.titulo::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--oro-claro), transparent); }
+
+.ultimo { display: flex; gap: 14px; align-items: stretch; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 22px; padding: 10px; text-decoration: none; color: inherit; box-shadow: 0 10px 30px rgba(120, 60, 70, 0.07); transition: transform .2s, box-shadow .2s; }
+.ultimo:hover { transform: translateY(-2px); box-shadow: 0 14px 34px rgba(120, 60, 70, 0.12); }
+.miniatura { position: relative; flex: none; width: 92px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; background: var(--rubor); }
+.miniatura img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.miniatura .play { position: absolute; right: 6px; bottom: 6px; }
+.miniatura .play span { width: 28px; height: 28px; border-radius: 50%; background: rgba(255, 255, 255, 0.92); display: grid; place-items: center; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+.miniatura .play svg { width: 13px; height: 13px; margin-left: 2px; color: var(--rosa-hondo); }
+.ultimo .info { display: flex; flex-direction: column; justify-content: center; padding: 4px 6px 4px 0; }
+.etiqueta { align-self: flex-start; font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--rosa-hondo); background: var(--rubor); padding: 4px 9px; border-radius: 999px; }
+.ultimo h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 19px; line-height: 1.2; margin-top: 10px; }
+.ultimo p { font-size: 13px; color: var(--tinta-2); margin-top: 6px; line-height: 1.4; }
+.ver { margin-top: 12px; font-size: 13px; font-weight: 700; color: var(--rosa); }
+
+.enlace { display: flex; align-items: center; gap: 14px; width: 100%; padding: 12px 16px 12px 12px; margin-bottom: 10px; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 18px; text-decoration: none; color: inherit; transition: transform .2s, border-color .2s; }
+.enlace:hover { transform: translateY(-2px); border-color: var(--oro-claro); }
+.enlace .ic { flex: none; width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: var(--rubor); color: var(--rosa-hondo); }
+.enlace .ic svg { width: 20px; height: 20px; }
+.enlace .txt { flex: 1; min-width: 0; }
+.enlace strong { display: block; font-size: 15px; font-weight: 700; }
+.enlace small { display: block; font-size: 12.5px; color: var(--tinta-2); margin-top: 2px; }
+.flecha { color: var(--tinta-3); flex: none; }
+.flecha svg { width: 18px; height: 18px; display: block; }
+
+.productos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.producto { display: flex; flex-direction: column; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 20px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+.producto:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(120, 60, 70, 0.1); }
+.producto .foto { aspect-ratio: 1; background: linear-gradient(180deg, #FFF9F4, #F8EDE6); display: grid; place-items: center; padding: 14px; }
+.producto .foto img { width: 100%; height: 100%; object-fit: contain; }
+.producto .datos { padding: 10px 12px 13px; border-top: 1px solid var(--linea); }
+.producto .tipo { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--oro); }
+.producto strong { display: block; font-size: 14px; line-height: 1.3; margin-top: 3px; }
+.producto small { display: block; font-size: 12px; color: var(--tinta-2); margin-top: 3px; }
+
+.subtitulo { font-size: 13px; color: var(--tinta-2); margin: -6px 0 14px; }
+.sello-p { position: absolute; top: 10px; left: 10px; z-index: 2; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; padding: 5px 9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 4px 10px rgba(80, 30, 50, 0.12); }
+.sello-p svg { width: 11px; height: 11px; }
+.sello-p { white-space: nowrap; }
+.destacado > .sello-p { top: -11px; left: 18px; }
+.producto .foto > svg, .destacado .foto > svg { width: 46%; height: 46%; color: var(--oro); }
+.producto .datos { flex: 1; display: flex; flex-direction: column; }
+.producto .boton-p { margin-top: auto !important; }
+.producto .datos > :nth-last-child(2) { margin-bottom: 10px; }
+.s-top { background: linear-gradient(135deg, #F6E2B3, #D4A954); color: #4A3410; }
+.s-favorito { background: var(--rosa); color: #fff; }
+.s-video { background: var(--tinta); color: #FFF4EC; }
+.s-nuevo { background: #fff; color: var(--rosa-hondo); border: 1px solid var(--rubor); }
+.producto { position: relative; }
+.producto .boton-p { margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 10px; border-radius: 12px; background: var(--rubor); color: var(--rosa-hondo); font-weight: 700; font-size: 13px; transition: background .2s, color .2s; }
+.producto:hover .boton-p { background: var(--rosa); color: #fff; }
+.producto .precio { font-size: 12px; color: var(--tinta-2); margin-top: 4px; }
+.estrellas { color: #D4A954; font-size: 12px; letter-spacing: 1px; margin-top: 3px; }
+.destacado { position: relative; display: grid; grid-template-columns: 42% 1fr; gap: 14px; align-items: center; margin-bottom: 12px; padding: 12px; border-radius: 24px; text-decoration: none; color: inherit; background: var(--tarjeta); border: 1.5px solid transparent; background-image: linear-gradient(var(--tarjeta), var(--tarjeta)), linear-gradient(135deg, #F3E3BF, var(--oro), #F6DCE3, var(--oro)); background-origin: border-box; background-clip: padding-box, border-box; box-shadow: 0 16px 36px rgba(178, 58, 102, 0.14); transition: transform .2s; }
+.destacado:hover { transform: translateY(-2px); }
+.destacado .foto { aspect-ratio: 1; border-radius: 16px; background: linear-gradient(180deg, #FFF9F4, #F8EDE6); display: grid; place-items: center; padding: 14px; position: relative; }
+.destacado .foto img { width: 100%; height: 100%; object-fit: contain; }
+.destacado .tipo { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--oro); }
+.destacado h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 20px; line-height: 1.15; margin-top: 4px; }
+.destacado p { font-size: 13px; color: var(--tinta-2); line-height: 1.4; margin-top: 6px; }
+.destacado .cta { position: relative; overflow: hidden; margin-top: 12px; display: inline-flex; align-items: center; gap: 6px; padding: 11px 16px; border-radius: 999px; background: var(--rosa); color: #fff; font-weight: 700; font-size: 14px; box-shadow: 0 8px 18px rgba(217, 82, 127, 0.35); animation: late 2.4s 3.6s ease-in-out infinite; }
+.destacado .cta::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent); transform: skewX(-20deg); animation: reflejo 2.4s 3.6s ease-in-out infinite; }
+@keyframes late { 0%, 100% { transform: scale(1); } 12% { transform: scale(1.06); } 24% { transform: scale(1); } }
+@keyframes reflejo { 0% { left: -60%; } 40%, 100% { left: 130%; } }
+@keyframes salta { 0% { transform: translateY(0); } 40% { transform: translateY(-6px); } 100% { transform: translateY(0); } }
+.llega .producto, .llega .destacado { animation: salta 0.5s ease-out both; }
+.llega .producto:nth-child(2) { animation-delay: .08s; } .llega .producto:nth-child(3) { animation-delay: .16s; } .llega .producto:nth-child(4) { animation-delay: .24s; }
+@media (max-width: 360px) { .destacado { grid-template-columns: 1fr; } }
+.pronto { width: 100%; border-radius: 22px; padding: 26px 22px; text-align: center; background: linear-gradient(180deg, rgba(255,255,255,0.75), rgba(255,255,255,0.45)); border: 1px solid var(--linea); }
+.pronto .frasco { width: 44px; height: 44px; margin: 0 auto 10px; color: var(--oro); }
+.pronto b { display: block; font-family: "Fraunces", Georgia, serif; font-style: italic; font-weight: 500; font-size: 20px; color: var(--tinta); }
+.pronto p { font-size: 14px; line-height: 1.5; color: var(--tinta-2); margin-top: 6px; }
+
+footer { margin-top: 36px; text-align: center; font-size: 11.5px; line-height: 1.6; color: var(--tinta-3); max-width: 360px; }
+footer .marca { font-family: "Fraunces", Georgia, serif; font-style: italic; font-size: 15px; color: var(--tinta-2); margin-bottom: 8px; }
+@media (max-width: 350px) { h1 { font-size: 38px; } .ultimo h3 { font-size: 17px; } }
+/* entrada: Inés aparece en su espejo y lo demás sube detrás, en 2 s */
+@keyframes aparece { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes espejo { 0% { opacity: 0; transform: scale(0.86); } 60% { opacity: 1; transform: scale(1.03); } 100% { opacity: 1; transform: scale(1); } }
+.espejo { animation: espejo 0.9s cubic-bezier(.2,.8,.2,1) both; }
+h1 { animation: aparece 0.7s 0.45s cubic-bezier(.2,.8,.2,1) both; }
+.usuario { animation: aparece 0.7s 0.6s cubic-bezier(.2,.8,.2,1) both; }
+.bio { animation: aparece 0.7s 0.75s cubic-bezier(.2,.8,.2,1) both; }
+.redes { animation: aparece 0.7s 0.9s cubic-bezier(.2,.8,.2,1) both; }
+.seccion { animation: aparece 0.7s 1.05s cubic-bezier(.2,.8,.2,1) both; }
+.seccion + .seccion { animation-delay: 1.15s; }
+.seccion + .seccion + .seccion { animation-delay: 1.25s; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="halo" aria-hidden="true"></div>
+<main>
+  <div class="espejo" id="espejo"><img src="ines.jpg" alt="Inés, de Divas Tips" width="156" height="200"><img class="parpadeo" src="ines-parpadeo.jpg" alt="" aria-hidden="true"><span class="sello">con Inés</span></div>
+  <h1>Divas Tips</h1>
+  <div class="usuario">@thedivastips</div>
+  <p class="bio">Lo que tu piel, tu pelo y tus uñas <em>no te cuentan</em>. Belleza explicada por dentro, sin rollos.</p>
+  <nav class="redes" aria-label="Redes">
+    <a class="red" href="https://www.instagram.com/thedivastips/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </nav>
+
+  <section class="seccion">
+    <div class="titulo"><h2>Último <i>vídeo</i></h2></div>
+    <div id="ultimo"></div>
+  </section>
+
+  <section class="seccion" id="bloque-enlaces">
+    <div class="titulo"><h2>Enlaces</h2></div>
+    <div id="enlaces"></div>
+  </section>
+
+  <section class="seccion" id="afiliados">
+    <div class="titulo"><h2>Lo que uso <i>de verdad</i></h2></div>
+    <p class="subtitulo" id="subtitulo-productos" hidden>Toca cualquiera para verlo en Amazon.</p>
+    <div id="productos"></div>
+  </section>
+
+  <footer>
+    <div class="marca">Divas Tips</div>
+    <p>En calidad de Afiliada de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. A ti no te cuesta nada más.</p>
+    <p>Los vídeos son divulgación, no consejo médico.</p>
+  </footer>
+</main>
+
+<script>
+// ─── Aquí se cambia todo ───────────────────────────────────────────────────────────
+const ULTIMO = { titulo: "Qué hace el Ozempic dentro de tu cuerpo", detalle: "Por qué deja de apetecerte comer, explicado por dentro.", miniatura: "ozempic.jpg", url: "https://www.instagram.com/thedivastips/" };
+// ENLACES: icono = instagram | video | estrella | regalo | correo
+const ENLACES = [
+  { icono: "video", titulo: "Todos mis vídeos", detalle: "Uno nuevo cada semana", url: "https://www.instagram.com/thedivastips/" },
+];
+// PRODUCTOS: mientras esté vacío, sale «Muy pronto».
+//   destacado: true → sale grande arriba, con el botón rosa (uno solo).
+//   sello: "top" (Top ventas: solo si Amazon lo marca como n.º 1 o «más vendido»), "favorito" (Favorito de Inés),
+//          "video" (Sale en el vídeo), "nuevo".
+//   estrellas y precio: copiarlos de Amazon tal cual (se pueden dejar vacíos).
+const PRODUCTOS = [
+  // { destacado: true, sello: "favorito", tipo: "Sérum", nombre: "Retinol 0,3 %", detalle: "El del vídeo del retinol", estrellas: 4.5, precio: "", imagen: "productos/retinol.jpg", url: "https://amzn.to/..." },
+];
+// ──────────────────────────────────────────────────────────────────────────────────
+
+const ICONOS = {
+  video: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="13" height="14" rx="3"/><path d="M16 10.5l5-3v9l-5-3z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></svg>',
+  estrella: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>',
+  regalo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8c-1.5-3-5-3.5-5-1.2C7 8 9 8 12 8zm0 0c1.5-3 5-3.5 5-1.2C17 8 15 8 12 8z"/></svg>',
+  correo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>',
+};
+const FLECHA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12.5-7.5z"/></svg>';
+const FRASCO = '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="18" y="5" width="12" height="7" rx="2"/><path d="M16 12h16l2 6v22a3 3 0 0 1-3 3H17a3 3 0 0 1-3-3V18z"/><path d="M14 24h20M19 31h10"/></svg>';
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+document.getElementById("ultimo").innerHTML = `
+  <a class="ultimo" href="${esc(ULTIMO.url)}" target="_blank" rel="noopener">
+    <span class="miniatura"><img src="${esc(ULTIMO.miniatura)}" alt=""><span class="play"><span>${PLAY}</span></span></span>
+    <span class="info"><span class="etiqueta">Nuevo</span><h3>${esc(ULTIMO.titulo)}</h3><p>${esc(ULTIMO.detalle)}</p><span class="ver">Ver el vídeo →</span></span>
+  </a>`;
+document.getElementById("enlaces").innerHTML = ENLACES.map((e) => `
+  <a class="enlace" href="${esc(e.url)}" target="_blank" rel="noopener">
+    <span class="ic">${ICONOS[e.icono] || ICONOS.estrella}</span>
+    <span class="txt"><strong>${esc(e.titulo)}</strong>${e.detalle ? `<small>${esc(e.detalle)}</small>` : ""}</span>
+    <span class="flecha">${FLECHA}</span>
+  </a>`).join("");
+if (!ENLACES.length) document.getElementById("bloque-enlaces").remove();
+const CORONA = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 12H5z"/></svg>';
+const CORAZON = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-9.2-9C1.4 7.9 3.4 4.5 6.8 4.5c2 0 3.5 1.1 4.2 2.4h2c.7-1.3 2.2-2.4 4.2-2.4 3.4 0 5.4 3.4 4 6.5C19 15.6 12 20 12 20z"/></svg>';
+const SELLOS = { top: ["Top ventas", CORONA], favorito: ["Favorito de Inés", CORAZON], video: ["Sale en el vídeo", PLAY], nuevo: ["Nuevo", ""] };
+const sello = (s) => (SELLOS[s] ? `<span class="sello-p s-${s}">${SELLOS[s][1]}${SELLOS[s][0]}</span>` : "");
+const estrellas = (n) => (n ? `<span class="estrellas" aria-label="${n} de 5">${"★".repeat(Math.round(n))}${"☆".repeat(5 - Math.round(n))} <span style="color:var(--tinta-2);letter-spacing:0">${String(n).replace(".", ",")}</span></span>` : "");
+const foto = (p) => (p.imagen ? `<img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy">` : FRASCO);
+const grande = PRODUCTOS.find((p) => p.destacado), resto = PRODUCTOS.filter((p) => p !== grande);
+document.getElementById("productos").innerHTML = PRODUCTOS.length
+  ? (grande ? `
+      <a class="destacado" href="${esc(grande.url)}" target="_blank" rel="sponsored noopener">
+        ${sello(grande.sello)}<span class="foto">${foto(grande)}</span>
+        <span>${grande.tipo ? `<span class="tipo">${esc(grande.tipo)}</span>` : ""}<h3>${esc(grande.nombre)}</h3>${estrellas(grande.estrellas)}${grande.detalle ? `<p>${esc(grande.detalle)}</p>` : ""}<span class="cta">Verlo en Amazon →</span></span>
+      </a>` : "") +
+    (resto.length ? `<div class="productos">${resto.map((p) => `
+      <a class="producto" href="${esc(p.url)}" target="_blank" rel="sponsored noopener">
+        ${sello(p.sello)}<span class="foto">${foto(p)}</span>
+        <span class="datos">${p.tipo ? `<span class="tipo">${esc(p.tipo)}</span>` : ""}<strong>${esc(p.nombre)}</strong>${estrellas(p.estrellas)}${p.detalle ? `<small>${esc(p.detalle)}</small>` : ""}${p.precio ? `<span class="precio">${esc(p.precio)}</span>` : ""}<span class="boton-p">Verlo →</span></span>
+      </a>`).join("")}</div>` : "")
+  : `<div class="pronto"><div class="frasco">${FRASCO}</div><b>Muy pronto</b><p>Aquí iré dejando los productos de cada vídeo. Solo los que uso yo de verdad.</p></div>`;
+document.getElementById("subtitulo-productos").hidden = !PRODUCTOS.length;
+
+// Inés parpadea: cada 2,5-5,5 s, a veces dos veces seguidas
+const espejo = document.getElementById("espejo");
+const parpadea = (luego) => { espejo.classList.add("cierra"); setTimeout(() => { espejo.classList.remove("cierra"); if (luego) setTimeout(luego, 160); }, 130); };
+const siguiente = () => setTimeout(() => { Math.random() < 0.25 ? parpadea(() => parpadea(siguiente)) : parpadea(siguiente); }, 2500 + Math.random() * 3000);
+const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!quieto) siguiente();
+
+// Si en 3 s no hace nada, baja sola y suave hasta «Lo que uso de verdad». Si toca o hace scroll antes, no.
+let tocado = false;
+for (const ev of ["wheel", "touchstart", "keydown", "mousedown"]) addEventListener(ev, () => { tocado = true; }, { passive: true, once: true });
+if (!quieto && !location.hash) setTimeout(() => {
+  if (tocado || scrollY > 40) return;
+  const fin = document.documentElement.scrollHeight - innerHeight;
+  const desde = scrollY, hasta = Math.min(fin, document.getElementById("afiliados").getBoundingClientRect().top + scrollY - 20), t0 = performance.now();
+  if (hasta - desde < 10) return;
+  const dur = Math.min(1800, Math.max(1100, (hasta - desde) * 1.4));
+  const suave = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  let hecho = false;
+  const acaba = () => { if (hecho) return; hecho = true; if (!tocado) scrollTo(0, hasta); document.getElementById("afiliados").classList.add("llega"); };
+  const paso = () => { if (tocado || hecho) return; const k = Math.max(0, Math.min(1, (performance.now() - t0) / dur)); scrollTo(0, desde + (hasta - desde) * suave(k)); if (k < 1) requestAnimationFrame(paso); else acaba(); };
+  requestAnimationFrame(paso);
+  setTimeout(acaba, dur + 250); // por si el navegador frena la animación (pestaña en segundo plano), que acabe igual
+}, 3000);
+</script>
+</body>
+</html>
